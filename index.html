@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte - Rotação de Culturas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Agro Forte</h1>
+    <p>Futuro Sustentável: Equilíbrio entre Produção e Meio Ambiente</p>
+</header>
+
+<main>
+
+    <section class="explicacao">
+        <h2>Simulador de Rotação de Culturas</h2>
+
+        <p>
+            Escolha uma cultura para cada área da propriedade.
+            Repetir a mesma cultura esgota o solo.
+            Fazer a rotação correta mantém a terra fértil.
+        </p>
+    </section>
+
+    <section class="campo">
+
+        <div class="lote" id="lote1">
+            <h3>Lote 1</h3>
+            <p class="status">Solo pronto</p>
+
+            <select class="cultura">
+                <option value="">Escolha</option>
+                <option value="soja">Soja</option>
+                <option value="milho">Milho</option>
+                <option value="pastagem">Pastagem</option>
+            </select>
+
+            <button onclick="plantar(1)">
+                Plantar
+            </button>
+        </div>
+
+        <div class="lote" id="lote2">
+            <h3>Lote 2</h3>
+            <p class="status">Solo pronto</p>
+
+            <select class="cultura">
+                <option value="">Escolha</option>
+                <option value="soja">Soja</option>
+                <option value="milho">Milho</option>
+                <option value="pastagem">Pastagem</option>
+            </select>
+
+            <button onclick="plantar(2)">
+                Plantar
+            </button>
+        </div>
+
+        <div class="lote" id="lote3">
+            <h3>Lote 3</h3>
+            <p class="status">Solo pronto</p>
+
+            <select class="cultura">
+                <option value="">Escolha</option>
+                <option value="soja">Soja</option>
+                <option value="milho">Milho</option>
+                <option value="pastagem">Pastagem</option>
+            </select>
+
+            <button onclick="plantar(3)">
+                Plantar
+            </button>
+        </div>
+
+        <div class="lote" id="lote4">
+            <h3>Lote 4</h3>
+            <p class="status">Solo pronto</p>
+
+            <select class="cultura">
+                <option value="">Escolha</option>
+                <option value="soja">Soja</option>
+                <option value="milho">Milho</option>
+                <option value="pastagem">Pastagem</option>
+            </select>
+
+            <button onclick="plantar(4)">
+                Plantar
+            </button>
+        </div>
+
+    </section>
+
+    <section class="painel">
+        <h2>Indicador de Sustentabilidade</h2>
+
+        <div id="pontuacao">
+            🌿 Solo saudável: 0
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    Projeto Agrinho 2026
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
